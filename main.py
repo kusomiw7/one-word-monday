@@ -6,13 +6,13 @@ Writes exactly one word summing up Monday to
 requires. The word is fixed: no randomness, no clock, no network, so
 every run produces byte-identical output.
 
-Entry (7 characters): Mondoom -- Monday plus doom: the dread of the
-week's first alarm, in a single word.
+Entry (12 characters): Alarmageddon -- alarm plus Armageddon: the
+Monday alarm clock as the end of the world, in a single word.
 """
 
 import os
 
-LINE = "Mondoom"
+LINE = "Alarmageddon"
 
 
 def main() -> None:
